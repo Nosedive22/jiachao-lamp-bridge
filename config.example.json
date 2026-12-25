@@ -1,0 +1,42 @@
+{
+  "bemfa": {
+    "host": "bemfa.com",
+    "port": 9503,
+    "uid": "YOUR_BEMFA_PRIVATE_KEY",
+    "topic": "YOUR_LAMP_TOPIC_002",
+    "subscribe_set_topic": false,
+    "keepalive_sec": 60
+  },
+  "jiachao": {
+    "base_url": "https://dc02.iotdreamcatcher.net.cn:12443",
+    "phone": "YOUR_PHONE_NUMBER",
+    "password": "YOUR_JIACHAO_PASSWORD",
+    "password_md5": "",
+    "device_id": "YOUR_DEVICE_ID",
+    "dtype": "LT",
+    "sid_open": 11,
+    "sid_close": 12,
+    "uuid": "bridge001",
+    "phone_brand": "Android",
+    "token_file": "token.json",
+    "timeout_sec": 8,
+    "max_retries": 2,
+    "token_refresh_before_sec": 86400,
+    "insecure_skip_verify": true
+  },
+  "healthcheck": {
+    "enabled": true,
+    "interval_hours": 12
+  },
+  "logging": {
+    "file": "bridge.log",
+    "max_size_mb": 2,
+    "max_backups": 3
+  },
+  "alert": {
+    "feishu_webhook": "",
+    "feishu_secret": "",
+    "disconnect_alert_after_sec": 300,
+    "cooldown_sec": 3600
+  }
+}
